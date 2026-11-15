@@ -36,7 +36,7 @@ export default function Page() {
     fr: {
       recognize: "RECONNAITRE\nUN HÉRISSON EN DÉTRESSE",
       firstAid: "LES PREMIERS GESTES",
-      centers: "LA LISTE DES\nCENTRES DE SOINS",
+      centers: "CONTACTEZ\n UN CENTRE DE SOINS",
       protection: "LA PROTECTION\nDES HÉRISSONS",
       protectionSubtitle:
         "Conseils aux entreprises, \nà l'administration et aux particuliers.",
@@ -47,7 +47,7 @@ export default function Page() {
     en: {
       recognize: "RECOGNIZE\nA HEDGEHOG IN DISTRESS",
       firstAid: "FIRST AID",
-      centers: "CARE CENTERS\nLIST",
+      centers: "CARE \nCENTERS LIST",
       protection: "PROTECTING\nHEDGEHOGS",
       protectionSubtitle:
         "Advice for businesses, \n administration and individuals.",

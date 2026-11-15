@@ -37,7 +37,7 @@ export default function CentresSoins() {
 
   const t = {
     fr: {
-      title: "3. LISTE DES\nCENTRES DE SOINS",
+      title: "3. CONTACTEZ \nUN CENTRE DE SOINS",
       intro: "Vous avez consulté les 2 premières étapes :",
       prepare: "Préparez les informations à communiquer au centre de soins :",
       searchLabel:
@@ -263,11 +263,12 @@ export default function CentresSoins() {
             : "from the list below."}
           {"\n"} {"\n"}
           {language === "fr"
-            ? "Ne pas se rendre dans un centre de soins sans l'avoir contacté auparavant car il est nécessaire de vérifier leur disponibilité."
-            : "Do not go to a care center without contacting them first, because it is necessary to check their availability."}
+            ? "Ne pas se rendre dans un centre de soins sans l'avoir contacté auparavant car il est nécessaire de vérifier si des places sont disponibles."
+            : "Do not go to a health center without first contacting them, it is necessary to check if places are available."}
         </Text>
-
-        {/* --- DÉPLACEZ LA BARRE DE RECHERCHE ICI --- */}
+        {/* NOTE IMPORTANTE */}
+        <Text style={styles.noteText}>{t.note}</Text>
+        {/* ---  BARRE DE RECHERCHE ICI --- */}
         <View style={styles.searchContainer}>
           <Text style={styles.searchLabel}>{t.searchLabel}</Text>
           <TextInput
@@ -309,11 +310,6 @@ export default function CentresSoins() {
           </TouchableOpacity>
         </View>
 
-        {/* NOTE IMPORTANTE */}
-        <Text style={styles.noteText}>
-          {"\n"}
-          {t.note}
-        </Text>
         {/* LISTE DES CENTRES FILTRÉS */}
         <View style={styles.centersList}>
           {filteredCenters.length > 0 ? (

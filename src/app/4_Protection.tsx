@@ -56,11 +56,12 @@ export default function PremiersGestes() {
         "Toute l'année, mettez à disposition de l'eau dans un bac peu profond.",
       section4: "La nourriture",
       section5: "Construction d'une cantine avec plan",
-      section6: "Condamnation des trous et des évacuations",
+      section6: "Condamnation des trous \net des évacuations",
       section7:
         "Aménager une rampe sur\nles plans d'eau et les rebords de piscines",
       section8:
         "Conseil pour les administrations, les sociétés de construction immobilière...",
+      section9: "Couture de pochons en polaire \npour les centres de soins",
     },
     en: {
       title: "4. PROTECTING\nHEDGEHOGS",
@@ -74,8 +75,8 @@ export default function PremiersGestes() {
       section5: "Build a feeding station with a plan",
       section6: "Closing off holes, drains and openings...",
       section7: "Install a ramp at ponds and along swimming pool edges",
-
       section8: "Advice for administrations and construction companies...",
+      section9: "Sewing fleece bags for care centers",
     },
   }[language];
   const copy = (fr: string, en: string) => (language === "fr" ? fr : en);
@@ -128,8 +129,8 @@ export default function PremiersGestes() {
               <Text style={styles.instructionTextBullet}> </Text>
               <Text style={[styles.instructionText, { flex: 1 }]}>
                 {copy(
-                  "Si vous souhaitez apporter un don en nature (nourriture, coutures de pochons en polaires, cages ou matériel médical...), renseignez-vous auparavant, auprès de l'association concernant ses besoins. \n\nSi vous avez un peu de temps à consacrer, les centres de soins ont besoin de personnes qui puissent rapatrier les hérissons en détresse du lieu de leur découverte vers un centre de soins. Faites vous connaître auprès de ces derniers.\n\nLes centres de soins vivent essentiellement de dons de particuliers et parfois de rares subventions régionales, départementales ou municipales... En plus de personnes bénévoles, ils ont besoin d'argent pour soigner les hérissons : frais vétérinaires, nourriture, matériels médicaux... \n\nCes centres ont le même objectif : soigner les hérissons. Ce sont des associations reconnues d'intérêt général ; Votre don peut être déductible des impôts. Renseignez-vous sur les sites internet auprès de ces associations.",
-                  "If you wish to make a donation in kind (food, fleece bag, cages or medical equipment...), find out beforehand from the association regarding its needs. \n\nThe care centers live mainly from donations from individuals and sometimes from rare regional, departmental or municipal subsidies... In addition to volunteers, they need money to care for hedgehogs: veterinary costs, food, medical equipment... \n\nAll have the same goal: to care for hedgehogs. These are recognized associations of general interest; your donation may be tax deductible. Find out more on the websites from these associations.",
+                  "Si vous souhaitez apporter un don en nature (nourriture, coutures de pochons en polaires, dons de journaux, cages ou matériels médicaux...), renseignez-vous auparavant, auprès de l'association concernant ses besoins. \n\nSi vous avez un peu de temps à consacrer, les centres de soins ont besoin de personnes qui puissent rapatrier les hérissons en détresse du lieu de leur découverte vers un centre de soins. \nFaites vous connaître auprès de ces derniers.\n\nLes centres de soins vivent essentiellement de dons de particuliers et parfois de très rares subventions régionales, départementales ou municipales... Les centres de soins ont besoin d'argent pour fonctionner et soigner les hérissons : frais vétérinaires, achat de nourritures, matériels médicaux... \n\nCes centres ont le même objectif : soigner les hérissons. Ce sont des associations reconnues d'intérêt général ; Votre don peut être déductible des impôts. Renseignez-vous sur les sites internet auprès de ces associations.",
+                  "If you wish to make a donation in kind (food, fleece bag, newspapers, cages or medical equipment...), find out beforehand from the association regarding its needs. \n\nThe care centers live mainly from donations from individuals and sometimes from rare regional, departmental or municipal subsidies... In addition to volunteers, they need money to care for hedgehogs: veterinary costs, food, medical equipment... \n\nAll have the same goal: to care for hedgehogs. These are recognized associations of general interest; your donation may be tax deductible. Find out more on the websites from these associations.",
                 )}
               </Text>
             </View>
@@ -165,7 +166,7 @@ export default function PremiersGestes() {
           <View style={styles.illustrationContainer}>
             <View style={styles.illustrationRow}>
               <Image
-                source={require("../../assets/images/4_1_144_dpi.png")} // Remplacez gloves.png par le vrai nom de votre fichier
+                source={require("../../assets/images/4_1_144dpi.png")}
                 style={styles.miniIcon}
               />
             </View>
@@ -262,8 +263,8 @@ export default function PremiersGestes() {
               <Text style={styles.bulletListDot}>{"- "}</Text>
               <Text style={[styles.instructionText, { flex: 1 }]}>
                 {copy(
-                  "de préférence de bonne qualité et sans céréales (car elles sont trop sucrées) ;",
-                  "preferably good quality and grain-free (because they are too sweet);",
+                  "de préférence de bonne qualité sans céréales car elles sont trop sucrées ;",
+                  "preferably good quality and grain-free because they are too sweet;",
                 )}
               </Text>
             </View>
@@ -271,7 +272,7 @@ export default function PremiersGestes() {
               <Text style={styles.bulletListDot}>{"- "}</Text>
               <Text style={[styles.instructionText, { flex: 1 }]}>
                 {copy(
-                  "privilégier les croquettes pour chats ou chaton car elles sont significativement plus riches en protéines et leur taille plus petites correspondent mieux à leur petite machoire ;",
+                  "privilégier les croquettes pour chats car elles sont significativement plus riches en protéines et leur taille plus petites correspondent mieux à leur petite machoire ;",
                   "Opt for cat or kitten kibble, as it is significantly higher in protein, and its smaller size is better suited to their small jaws;",
                 )}
               </Text>
@@ -356,7 +357,7 @@ export default function PremiersGestes() {
               </Text>
               <Text style={[styles.tipText, { flex: 1 }]}>
                 {copy(
-                  "ajoutez un toit en verre sécurit® et une caméra installée au-dessus pour observer le comportement des hérissons la nuit ;",
+                  "posez un toit en verre sécurit® et une caméra installée au-dessus pour observer le comportement des hérissons la nuit ;",
                   "add a secure glass® roof and a camera installed above to observe the hedgehogs' behaviour at night;",
                 )}
               </Text>
@@ -387,7 +388,7 @@ export default function PremiersGestes() {
           <View style={styles.illustrationContainer}>
             <View style={styles.illustrationRow}>
               <Image
-                source={require("../../assets/images/4_2_144_dpi.png")}
+                source={require("../../assets/images/4_2_144dpi.png")}
                 style={styles.miniIcon}
               />
             </View>
@@ -443,7 +444,7 @@ export default function PremiersGestes() {
             <Text style={styles.instructionTextBullet}>{"▶ "}</Text>
             <Text style={[styles.instructionText, { flex: 1 }]}>
               {copy(
-                "les plans d'eau avec des bords hauts et les piscines sont des pièges mortels pour les hérissons. Sans aucune rampe, ils n'ont aucun moyen de quitter la piscine ou le plan d'eau, ils nagent jusqu'à épuisement et se noient.",
+                "Les plans d'eau avec des bords hauts et les piscines sont des pièges mortels pour les hérissons. Sans aucune rampe, ils n'ont aucun moyen de quitter la piscine ou le plan d'eau, ils nagent jusqu'à épuisement et se noient.",
                 "Bodies of water with steep sides and swimming pools are death traps for hedgehogs; without a ramp, they have no way to get out, so they swim until they are exhausted and drown.",
               )}
             </Text>
@@ -530,6 +531,241 @@ export default function PremiersGestes() {
                 © D.R. - rue Jacques Tati - {"\n"}Herblay-sur-Seine (Val
                 d&apos;Oise)
               </Text>
+            </View>
+          </View>
+        </View>
+        {/* SECTION 9 */}
+        <View style={styles.section}>
+          <Text style={styles.sectionNumber}>
+            {"\n\n"}
+            {t.section9}{" "}
+          </Text>
+          <View style={styles.pochonStep}>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"1. "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {copy(
+                  "Découpez 4 tissus polaires avec les dimensions indiquées ci-dessous. \nIl est préférable de choisir une couleur claire pour le pochon interne.",
+                  "Cut 4 fleece fabrics with the dimensions shown below. \nIt is better to choose a light color for the internal pouch.",
+                )}
+              </Text>
+            </View>
+            <View style={[styles.pochonIllustration, { gap: 1 }]}>
+              <View style={styles.illustrationRow}>
+                <Image
+                  source={require("../../assets/images/pochon_1_144dpi.png")}
+                  style={styles.pochonImage}
+                />
+              </View>
+            </View>
+          </View>
+          <View style={styles.pochonStep}>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"2. "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {copy(
+                  "Découpez en arrondis les 2 coins de chaques tissus.",
+                  "Round off the 2 corners of each piece of fabric.",
+                )}
+              </Text>
+            </View>
+            <View style={[styles.pochonIllustration, { gap: 1 }]}>
+              <View style={styles.illustrationRow}>
+                <Image
+                  source={require("../../assets/images/pochon_2_144dpi.png")}
+                  style={styles.pochonImage}
+                />
+              </View>
+            </View>
+          </View>
+          <View style={styles.pochonStep}>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"3. "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {copy(
+                  "Coudre au point droit à 5 mm du bord \nles 3 côtés du pochon externe.\nFaire de même pour le pochon interne, en laissant une ouverture de 7 cm environ dans le fond du pochon pour pouvoir le retourner par la suite.",
+                  "Sew along 3 sides of the outer pouch using a straight stitch, 5 mm from the edge. Do the same for the inner pouch, leaving a 7 cm opening at the bottom so that it can be turned right side out later.",
+                )}
+              </Text>
+            </View>
+            <View style={[styles.pochonIllustration, { gap: 1 }]}>
+              <View style={styles.illustrationRow}>
+                <Image
+                  source={require("../../assets/images/pochon_3_144dpi.png")}
+                  style={styles.pochonImage}
+                />
+              </View>
+            </View>
+          </View>
+          <View style={styles.instructionContainer}>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"4. "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {copy(
+                  "Retournez le pochon interne.",
+                  "Turn the inner pouch right side out.",
+                )}
+              </Text>
+            </View>
+            <View style={[styles.pochonIllustration, { gap: 1 }]}>
+              <View style={styles.illustrationRow}>
+                <Image
+                  source={require("../../assets/images/pochon_4_144dpi.png")}
+                  style={styles.pochonImage}
+                />
+              </View>
+            </View>
+          </View>
+          <View style={styles.instructionContainer}>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"5. "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {copy(
+                  "Rentrez le pochon interne à l'intérieur du pochon externe.",
+                  "Fill the inner pouch with the outer pouch.",
+                )}
+              </Text>
+            </View>
+            <View style={[styles.pochonIllustration, { gap: 1 }]}>
+              <View style={styles.illustrationRow}>
+                <Image
+                  source={require("../../assets/images/pochon_5_144dpi.png")}
+                  style={styles.pochonImage}
+                />
+              </View>
+            </View>
+          </View>
+          <View style={styles.instructionContainer}>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"6. "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {copy(
+                  "Faire correspondre les coutures latérales du pochon interne avec le pochon externe. Puis coudre au point droit à 5 mm du bord le pourtour des pochons.",
+                  "Align the side seams of the inner pouch with those of the outer pouch. Then, using a straight stitch, sew around the perimeter of the pouches, 5 mm from the edge.",
+                )}
+              </Text>
+            </View>
+            <View style={[styles.pochonIllustration, { gap: 1 }]}>
+              <View style={styles.illustrationRow}>
+                <Image
+                  source={require("../../assets/images/pochon_6_144dpi.png")}
+                  style={styles.pochonImage}
+                />
+              </View>
+            </View>
+          </View>
+          <View style={styles.pochonStep}>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"7. "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {copy(
+                  "Sortir le pochon interne du pochon externe.",
+                  "Remove the inner pouch from the outer pouch.",
+                )}
+              </Text>
+            </View>
+            <View style={[styles.pochonIllustration, { gap: 1 }]}>
+              <View style={styles.illustrationRow}>
+                <Image
+                  source={require("../../assets/images/pochon_7_144dpi.png")}
+                  style={styles.pochonImage}
+                />
+              </View>
+            </View>
+          </View>
+          <View style={styles.pochonStep}>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"8. "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {copy(
+                  "Rentrez le pochon externe à l'intérieur du pochon interne.",
+                  "Fill the outer pouch with the inner pouch.",
+                )}
+              </Text>
+            </View>
+            <View style={[styles.pochonIllustration, { gap: 1 }]}>
+              <View style={styles.illustrationRow}>
+                <Image
+                  source={require("../../assets/images/pochon_8_144dpi.png")}
+                  style={styles.pochonImage}
+                />
+              </View>
+            </View>
+          </View>
+          <View style={styles.pochonStep}>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"9. "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {copy(
+                  "Sortir le pochon externe du pochon interne par le trou de 7 cm.",
+                  "Remove the outer pouch from the inner pouch through the 7 cm opening.",
+                )}
+              </Text>
+            </View>
+            <View style={[styles.pochonIllustration, { gap: 1 }]}>
+              <View style={styles.illustrationRow}>
+                <Image
+                  source={require("../../assets/images/pochon_9_144dpi.png")}
+                  style={styles.pochonImage}
+                />
+              </View>
+            </View>
+          </View>
+          <View style={styles.pochonStep}>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"10. "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {copy(
+                  "Refermez au point droit à 5 mm du bord, l'ouverture de 7 cm du pochon interne.",
+                  "Close at the right point 5mm from the edge, the 7cm opening of the internal pouch.",
+                )}
+              </Text>
+            </View>
+            <View style={[styles.pochonIllustration, { gap: 1 }]}>
+              <View style={styles.illustrationRow}>
+                <Image
+                  source={require("../../assets/images/pochon_10_144dpi.png")}
+                  style={styles.pochonImage}
+                />
+              </View>
+            </View>
+          </View>
+          <View style={styles.pochonStep}>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"11. "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {copy(
+                  "Coupez à ras tout les fils qui dépassent. Ils ne doivent plus être visibles. Les fils qui dépassent peuvent causer le syndrome du tourniquet ou syndrome du fil étrangleur en enroulant un orteil ou une patte.",
+                  "Cut all protruding threads flush. They should no longer be visible. Exceeding threads can cause turnstile syndrome or strangling hair syndrome by wrapping a toe or paw.",
+                )}
+              </Text>
+            </View>
+            <View style={[styles.pochonIllustration, { gap: 1 }]}>
+              <View style={styles.illustrationRow}>
+                <Image
+                  source={require("../../assets/images/pochon_11_144dpi.png")}
+                  style={styles.pochonImage}
+                />
+              </View>
+            </View>
+          </View>
+          <View style={styles.pochonStep}>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"12. "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {copy(
+                  "Rentrez le pochon interne dans le pochon externe. Votre pochon est prêt pour être envoyer à un centre de soins pour recueillir un hérisson en détresse.",
+                  "Insert the internal pouch into the external pouch. Your pouch is ready to be sent to a care center to collect a distressed hedgehog.",
+                )}
+              </Text>
+            </View>
+            <View style={[styles.pochonIllustration, { gap: 1 }]}>
+              <View style={styles.illustrationRow}>
+                <Image
+                  source={require("../../assets/images/pochon_12_144dpi.png")}
+                  style={styles.pochonImage}
+                />
+              </View>
             </View>
           </View>
         </View>
@@ -647,6 +883,7 @@ const styles = StyleSheet.create({
     color: "black",
     marginRight: 4,
   },
+
   instructionText: {
     fontSize: 18,
     color: COLORS.black,
@@ -661,6 +898,7 @@ const styles = StyleSheet.create({
     fontStyle: "italic",
     fontSize: 15,
   },
+
   illustrationContainer: {
     marginTop: 5,
     alignItems: "center",
@@ -669,9 +907,10 @@ const styles = StyleSheet.create({
   },
   illustrationRow: {
     flexDirection: "row",
-    gap: 5,
+    gap: 1,
     alignItems: "center",
   },
+
   miniIcon: {
     width: "100%",
     height: 230,
@@ -727,6 +966,21 @@ const styles = StyleSheet.create({
   image: {
     width: "100%",
     aspectRatio: 1,
+    resizeMode: "contain",
+    borderRadius: 8,
+  },
+  pochonStep: {
+    gap: 0,
+    marginTop: 4,
+  },
+  pochonIllustration: {
+    marginTop: 0,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  pochonImage: {
+    width: "100%",
+    height: 170,
     resizeMode: "contain",
     borderRadius: 8,
   },

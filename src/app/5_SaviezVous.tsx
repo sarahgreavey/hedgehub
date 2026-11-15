@@ -297,7 +297,7 @@ export default function PremiersGestes() {
               <Text style={styles.instructionTextBullet}>{"▶ "}</Text>
               <Text style={[styles.instructionText, { flex: 1 }]}>
                 {copy(
-                  "Du fait de la raréfaction des insectes, \ndûes aux pesticides, de la suppression des haies et des bocages, le hérisson est de plus en plus contraint de se nourrir de limaces, d'escargots et de vers de terre. Ces invertébrés sont des hôtes de parasites internes (vers pulmonaires et intestinaux) qui sont vecteurs de maladies et qui affaiblissent les hérissons. C'est une des causes de leur mortalité.",
+                  "Du fait de la raréfaction des insectes, \ndûes aux pesticides, à la modification du climat, le hérisson est de plus en plus contraint de se nourrir de limaces, d'escargots et de vers de terre. Ces invertébrés sont des hôtes de parasites internes (vers pulmonaires et intestinaux) qui sont vecteurs de maladies et qui affaiblissent les hérissons. C'est une des causes de leur mortalité.",
                   "Due to the scarcity of insects, due to pesticides, and the removal of hedges and bocages, the hedgehog is increasingly forced to feed on slugs, snails and earthworms. These invertebrates are hosts of internal parasites (lung and intestinal worms) which carry disease and weaken hedgehogs.",
                 )}
               </Text>
@@ -314,15 +314,15 @@ export default function PremiersGestes() {
               <Text style={styles.instructionTextBullet}> </Text>
               <Text style={[styles.instructionText, { flex: 1 }]}>
                 {copy(
-                  "Du fait que le hérisson ai une températeure corporelle plus basse que les autres mammifères, les puces du hérisson ne peuvent pas survivre sur d'autres animaux. Le hérisson est donc un hôte spécifique de la puce ",
-                  "Because the hedgehog has a lower body temperature than other mammals, hedgehog fleas cannot survive on other animals. The hedgehog is therefore a specific host of ",
+                  "Le hérisson ayant une températeure corporelle plus basse que les autres mammifères, le hérisson est donc un hôte spécifique de la puce",
+                  "Because the hedgehog has a lower body temperature than other mammals, the hedgehog is therefore a specific host of the flea",
                 )}
                 <Text style={{ fontStyle: "italic" }}>
-                  {copy("Archaeopsylla erinacei.", "Archaeopsylla erinacei.")}
+                  {copy(" Archaeopsylla erinacei.", " Archaeopsylla erinacei.")}
                 </Text>
                 {copy(
-                  " Ces puces ne peuvent pas vivre sur les humains, sur les chiens ni sur les chats.",
-                  " These fleas do not live on humans, dogs and cats.",
+                  " Ces puces ne peuvent donc pas survivre sur d'autres animaux : les chiens, les chats et ni sur les humains. ",
+                  " These fleas do not live on humans, dogs and cats. ",
                 )}
               </Text>
             </View>
@@ -344,8 +344,8 @@ export default function PremiersGestes() {
               <Text style={styles.instructionTextBullet}>{"▶"} </Text>
               <Text style={[styles.instructionText, { flex: 1 }]}>
                 {copy(
-                  "Au Nord de la France, l'hibernation peut commencer à la mi-octobre jusqu'au début novembre (dès que les températures descendent régulièrement sous les 10 °C). ",
-                  "In the north of France, hibernation can begin in mid-October up to the start of November (once temperatures drop regularly below 10°C).",
+                  "Au Nord de la France, l'hibernation peut commencer à la mi-octobre jusqu'au début novembre (dès que les températures descendent régulièrement la nuit sous les 5 à 10 °C). ",
+                  "In the north of France, hibernation can begin in mid-October up to the start of November (once temperatures drop regularly at night below 5 to 10°C).",
                 )}
               </Text>
             </View>
@@ -362,8 +362,8 @@ export default function PremiersGestes() {
               <Text style={styles.instructionTextBullet}>{"▶"} </Text>
               <Text style={[styles.instructionText, { flex: 1 }]}>
                 {copy(
-                  "Le hérisson n'hiberne pas en continue. \nIl peut se réveiller tout les 8/10 jours. ",
-                  "The hedgehog does not hibernate continuously. \nIt can wake up every 8/10 days.",
+                  "L'hibernation ne s'effectue pas forcément d'une seule traite en continue. \nCertains hérissons peuvent se réveiller tout les 8/10 jours. ",
+                  "Hibernation does not necessarily occur continuously in a single bout. \nSome hedgehogs can wake up every 8/10 days.",
                 )}
               </Text>
             </View>

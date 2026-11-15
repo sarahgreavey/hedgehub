@@ -298,7 +298,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 39,
-    dept: "BELGIQUE",
+    dept: "BELGIQUE BE",
     city: "Namur",
     name: "CREAVES de Namur",
     phone: "0477 70 98 03",
@@ -306,7 +306,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 40,
-    dept: "BELGIQUE",
+    dept: "BELGIQUE BE",
     city: "Namur",
     name: "Annexe du CREAVES de Namur ASBL",
     phone: "À compléter",
@@ -322,7 +322,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 42,
-    dept: "BELGIQUE",
+    dept: "BELGIQUE BE",
     city: "Jumet",
     name: "Annexe Hérissons CREAVES de Jumet",
     phone: "À compléter",
@@ -339,7 +339,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 45,
-    dept: "BE",
+    dept: "BELGIQUE BE",
     city: "Saint-Nicolas",
     name: "CREAVES des Terrils / Saint Nicolas",
     phone: "0471 50 24 07",
@@ -371,7 +371,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 49,
-    dept: "BE",
+    dept: "BELGIQUE",
     city: "Birds Bay",
     name: "CREAVES Birds Bay",
     phone: "0495 31 14 21",
@@ -387,7 +387,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 51,
-    dept: "BELGIQUE",
+    dept: "BELGIQUE BE",
     city: "Virelles",
     name: "ASBL Virelles Nature",
     phone: "0476 94 22 25",
@@ -411,7 +411,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 54,
-    dept: "SUISSE",
+    dept: "SUISSE CH",
     city: "Le Vaud",
     name: "Zoo La Garenne",
     phone: "+41 22 366 11 14",
@@ -419,7 +419,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 55,
-    dept: "SUISSE",
+    dept: "SUISSE CH",
     city: "Chavornay",
     name: "ERMINEA",
     phone: "+41 24 565 37 99",
@@ -427,7 +427,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 56,
-    dept: "SUISSE",
+    dept: "SUISSE CH",
     city: "Lausanne",
     name: "Centre et Refuge SVPA",
     phone: "021 784 80 01",
@@ -435,7 +435,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 57,
-    dept: "SUISSE",
+    dept: "SUISSE CH",
     city: "Valais",
     name: "Association Tombapic",
     phone: "079 785 81 31",
@@ -443,7 +443,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 58,
-    dept: "FR",
+    dept: "SUISSE CH",
     city: "Fribourg",
     name: "Fondation Rita Roux pour la Défense et la Protection des Animaux",
     phone: "026 305 89 00",
@@ -451,7 +451,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 59,
-    dept: "ITALIE",
+    dept: "ITALIE IT",
     city: "Ticino",
     name: "Centro Ricci Maggia Indirizzo",
     phone: "091 753 29 22 / 079 423 74 60",
@@ -459,7 +459,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 60,
-    dept: "BE",
+    dept: "BELGIQUE BE",
     city: "Tavannes",
     name: "Acoeur-Sauvage",
     phone: "+41 76 592 09 61",
@@ -467,7 +467,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 61,
-    dept: "ZH",
+    dept: "SUISSE CH ZH",
     city: "Zürich",
     name: "Igelzentrum Zürich",
     phone: "044 362 02 03",
@@ -475,7 +475,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 62,
-    dept: "BE",
+    dept: "SUISSE CH",
     city: "Bern",
     name: "Verein Pro Igel",
     phone: "044 767 07 90",
@@ -483,7 +483,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 63,
-    dept: "GE",
+    dept: "SUISSE CH GE",
     city: "Genève",
     name: "Bioparc Genève",
     phone: "+41 22 774 38 08",
@@ -491,7 +491,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 64,
-    dept: "BELGIQUE",
+    dept: "BELGIQUE BE",
     city: "Templeuve",
     name: "Centre de Templeuve",
     phone: "À compléter",
@@ -499,7 +499,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 65,
-    dept: "BE",
+    dept: "BELGIQUE BE",
     city: "Frasne",
     name: "Centre de Frasne Les Anvaing",
     phone: "À compléter",
@@ -507,7 +507,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 66,
-    dept: "BELGIQUE",
+    dept: "BELGIQUE BE",
     city: "Perwez",
     name: "CREAVES de Perwez centre de revalidation",
     phone: "081 39 17 04",
@@ -515,7 +515,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 67,
-    dept: "BELGIQUE",
+    dept: "BELGIQUE BE",
     city: "Andenne",
     name: "CREAVES d'Andenne",
     phone: "0496 606 845",
@@ -531,7 +531,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 69,
-    dept: "BELGIQUE",
+    dept: "BELGIQUE BE",
     city: "Theux",
     name: "CREAVES de Theux",
     phone: "À compléter",
@@ -539,7 +539,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 70,
-    dept: "BELGIQUE",
+    dept: "BELGIQUE BE",
     city: "Ostkantone",
     name: "AVES Ostkantone",
     phone: "0471 19 31 67",
@@ -547,7 +547,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 71,
-    dept: "BELGIQUE",
+    dept: "BELGIQUE BE",
     city: "Hotton",
     name: "Centre de Hotton",
     phone: "084 46 70 89 / 0479 58 59 53",
@@ -579,7 +579,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 75,
-    dept: "CH",
+    dept: "SUISSE CH",
     city: "Saint-Maurice",
     name: "Héris-San Refuge et sanctuaire à hérissons",
     phone: "076 822 43 61",
@@ -747,7 +747,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 95,
-    dept: "BE",
+    dept: "BELGIQUE BE",
     city: "Quaregnon",
     name: "Le Chalet des Hirchons",
     phone: "0489 72 44 24",
@@ -795,7 +795,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 101,
-    dept: "CH",
+    dept: "SUISSE CH",
     city: "Courtelary",
     name: "Héri'Soins Station de soins pour hérissons",
     phone: "À compléter",

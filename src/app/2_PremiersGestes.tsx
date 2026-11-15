@@ -318,7 +318,7 @@ export default function PremiersGestes() {
                   Posez le <Text style={styles.bold}>carton au sol</Text> dans
                   une <Text style={styles.bold}>pièce</Text>{" "}
                   <Text style={styles.bold}>calme </Text>
-                  (par exemple,
+                  (par exemple,{" "}
                   <Text style={styles.bold}>
                     une salle de bain ou grand WC),
                   </Text>{" "}

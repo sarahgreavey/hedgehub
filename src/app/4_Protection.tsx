@@ -235,7 +235,7 @@ export default function PremiersGestes() {
           <View style={{ flexDirection: "row" }}>
             <Text style={[styles.instructionText, { flex: 1 }]}>
               {copy(
-                "Chacunes et Chacuns pourra se faire son opinion mais un constat qui ne peut être ignoré : la multiplication des canicules, la raréfaction des insectes (le hérisson étant insectivore) face aux pesticides, les escargots et les limaces (bien que ce ne soit pas leur nourriture de prédilection) empoisonnés par le métaldéhyde sous forme de petits granulés bleus. Les hérissons qui ingèrent ces limaces sont ensuite empoisonnés. Toutes ces situations sont préoccupantes pour la survie des hérissons.\n",
+                "Chacuns.nes pourra se faire son opinion mais ce constat ne peut être ignoré : la multiplication des canicules, la raréfaction des insectes (le hérisson étant insectivore) face aux pesticides, les escargots et les limaces (bien que ce ne soit pas leur nourriture de prédilection) empoisonnés par le métaldéhyde sous forme de petits granulés bleus. Les hérissons qui ingèrent ces limaces sont ensuite empoisonnés. Toutes ces situations sont préoccupantes pour la survie des hérissons.\n",
                 "Everyone is free to form their own opinion, but some facts cannot be ignored: the increasing number of heatwaves, the decline of insects (hedgehogs being insectivores) due to pesticides, and snails and slugs (although they are not their preferred food) poisoned by metaldehyde in the form of small blue pellets. Hedgehogs that eat these slugs are then poisoned as well. All of these situations are a serious concern for the survival of hedgehogs.\n",
               )}
             </Text>
@@ -244,7 +244,7 @@ export default function PremiersGestes() {
             <Text style={styles.instructionTextBullet}>{"▶ "}</Text>
             <Text style={[styles.instructionText, { flex: 1 }]}>
               {copy(
-                "Si vous souhaitez les aider en Automne, en hiver, en période de sécheresse, de canicule, de reproduction... :",
+                "Si vous souhaitez les aider en automne, en hiver, en période de sécheresse, de canicule, de reproduction... :",
                 "If you wish to help them during autumn, winter, periods of drought, heatwaves, or the breeding season...:",
               )}
             </Text>
@@ -536,10 +536,7 @@ export default function PremiersGestes() {
         </View>
         {/* SECTION 9 */}
         <View style={styles.section}>
-          <Text style={styles.sectionNumber}>
-            {"\n\n"}
-            {t.section9}{" "}
-          </Text>
+          <Text style={styles.sectionNumber}>{t.section9} </Text>
           <View style={styles.pochonStep}>
             <View style={{ flexDirection: "row" }}>
               <Text style={styles.instructionTextBullet}>{"1. "}</Text>
@@ -640,7 +637,7 @@ export default function PremiersGestes() {
               <Text style={styles.instructionTextBullet}>{"6. "}</Text>
               <Text style={[styles.instructionText, { flex: 1 }]}>
                 {copy(
-                  "Faire correspondre les coutures latérales du pochon interne avec le pochon externe. Puis coudre au point droit à 5 mm du bord le pourtour des pochons.",
+                  "Faire correspondre les coutures latérales du pochon interne avec le pochon externe. Puis coudre au point droit à 5 mm du bord le pourtour des 2 pochons.",
                   "Align the side seams of the inner pouch with those of the outer pouch. Then, using a straight stitch, sew around the perimeter of the pouches, 5 mm from the edge.",
                 )}
               </Text>

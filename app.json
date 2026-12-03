@@ -2,7 +2,7 @@
   "expo": {
     "name": "hedgehub",
     "slug": "hedgehub",
-    "version": "1.3.2",
+    "version": "1.3.3",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "hedgehub",
@@ -39,7 +39,8 @@
             "buildArchs": ["arm64-v8a", "armeabi-v7a"]
           }
         }
-      ]
+      ],
+      "expo-audio"
     ],
     "experiments": {
       "typedRoutes": true,

@@ -1,5 +1,8 @@
+import { useAudioPlayer, useAudioPlayerStatus } from "expo-audio";
 import { useFocusEffect, useNavigation, useRouter } from "expo-router";
 import { useCallback, useRef } from "react";
+import { Pressable, Text } from "react-native";
+
 import {
   Image,
   Platform,
@@ -7,7 +10,6 @@ import {
   ScrollView,
   StatusBar,
   StyleSheet,
-  Text,
   TouchableOpacity,
   View,
 } from "react-native";
@@ -28,12 +30,37 @@ const COLORS = {
 };
 
 // 2. LA FONCTION PRINCIPALE (UNE SEULE FOIS)
+function formatAudioTime(seconds: number) {
+  const total = Number.isFinite(seconds) ? Math.max(0, Math.floor(seconds)) : 0;
+
+  return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, "0")}`;
+}
 export default function Reconnaitre() {
   const router = useRouter();
   const navigation = useNavigation();
   const scrollViewRef = useRef<ScrollView>(null);
   const { language } = useLanguage();
+  const cracklePlayer = useAudioPlayer(
+    require("../../assets/audio/crepite_vers_pulmonaire.mp3"),
+  );
+  const coughPlayer = useAudioPlayer(
+    require("../../assets/audio/tousse_vers_pulmonaire.mp3"),
+  );
 
+  const crackleStatus = useAudioPlayerStatus(cracklePlayer);
+  const coughStatus = useAudioPlayerStatus(coughPlayer);
+
+  const progress =
+    crackleStatus.duration > 0
+      ? Math.min(
+          (crackleStatus.currentTime / crackleStatus.duration) * 100,
+          100,
+        )
+      : 0;
+  const coughProgress =
+    coughStatus.duration > 0
+      ? Math.min((coughStatus.currentTime / coughStatus.duration) * 100, 100)
+      : 0;
   const t = {
     fr: {
       title: "1. RECONNAÎTRE\nUN HÉRISSON EN DÉTRESSE",
@@ -41,7 +68,8 @@ export default function Reconnaitre() {
       day: "DE JOUR",
       next: "LES PREMIERS GESTES",
       cas: "CAS PARTICULIERS",
-      danger: "DÉTRESSE CONFIRMÉE !\n= URGENCE !",
+      danger:
+        "DÉTRESSE CONFIRMÉE !\n= URGENCE ! \nIL FAUT CONTACER \nUN CENTRE DE SOINS",
       center: "CONTACTER UN CENTRE DE SOIN",
     },
     en: {
@@ -117,7 +145,7 @@ export default function Reconnaitre() {
             </View>
             <Text style={styles.RecommandationText}>
               {copy(
-                "Dans ces situations, observez l'évolution de loin. Les hérissons ne doivent pas être en situation de danger immédiat (mouches, prédateurs, routes, trous...). \nSinon, sécurisez le ou les hérissons. Cliquez sur le bouton rouge ci-dessous : Les premiers gestes.",
+                "Dans ces situations, observez l'évolution de loin. Les hérissons ne doivent pas être en situation de danger immédiat (mouches, prédateurs, routes, trous...). \nSinon, sécurisez le ou les hérissons. Cliquez sur le bouton rouge (plus bas) : Les premiers gestes.",
                 "In these situations, observe from a distance. The hedgehogs must not be in immediate danger (flies, predators, roads, holes, etc.). If they are, move them to safety by tapping the red button below for Category 2: First Aid.",
               )}
               {"\n"}
@@ -204,8 +232,8 @@ export default function Reconnaitre() {
             {/* Bloc 1 */}
             <Text style={[styles.bulletText, { flex: 1 }]}>
               {copy(
-                "Il faut impérativement empêcher la hérissonne de fuir et d'abandonner son nid avec ses juvéniles. Elle risque de ne plus revenir les nourrir et les juvéniles mourront. Avec des gants ou une vieille serviette, placez la hérissonne, ses juvéniles et tous les éléments du nid (foin, feuilles...) ensemble afin qu'elle retrouve ses odeurs :",
-                "It is essential to prevent the mother from fleeing while she has young. She may not return to feed them, and they could die. Using gloves or an old towel, place the mother, her young and all the nesting material (hay, leaves, etc.) together so she can recognize their scent again:",
+                "Il faut impérativement empêcher la hérissonne de fuir et d'abandonner son nid avec ses juvéniles. Elle risque de ne plus revenir les nourrir et les juvéniles mourront. Avec des gants ou une vieille serviette éponge repliée plusieurs fois, placez la hérissonne, ses juvéniles et tous les éléments du nid (herbes, mousses, feuilles...) ensemble afin qu'elle retrouve ses odeurs :",
+                "It is essential to prevent the mother from fleeing while she has young. She may not return to feed them, and they could die. Using gloves or an old towel several times folded, place the mother, her young and all the nesting material (herbs, moss, leaves, etc.) together so she can recognize their scent again:",
               )}
             </Text>
             {/* Bloc 2 : Option A */}
@@ -288,8 +316,8 @@ export default function Reconnaitre() {
               <Text style={styles.bulletTextRed}>▶ </Text>
               <Text style={[styles.bulletText, { flex: 1 }]}>
                 {copy(
-                  "Des bébés hérissons aux yeux fermés, roses avec des piquants blancs, trouvés hors du nid : mettez des gants, prenez-les et déposez-les dans un carton avec une bouillotte entourée d'un tissu pour éviter les brûlures.",
-                  "Baby hedgehogs with closed eyes, pink skin and white spines found outside the nest: put on gloves, place them in a box with a hot-water bottle wrapped in fabric to prevent burns.",
+                  "Des bébés hérissons aux yeux fermés, roses avec des piquants blancs, trouvés hors du nid.",
+                  "Baby hedgehogs with closed eyes, pink skin and white spines found outside the nest.",
                 )}
                 {"\n"}
               </Text>
@@ -338,18 +366,106 @@ export default function Reconnaitre() {
               <Text style={styles.bulletTextRed}>▶ </Text>
               <Text style={[styles.bulletText, { flex: 1 }]}>
                 {copy(
-                  "Il respire difficilement : ses flancs se creusent, sa respiration crépite ou il tousse.",
+                  "Il respire difficilement : ses flancs se creusent lors de sa respiration. Sa respiration crépite, il 'glousse' (comme sur l'audio n°1) et/ou il tousse (comme sur l'audio n°2).",
                   "It is having difficulty breathing: its sides are sunken, it makes crackling sounds when breathing, or it coughs.",
                 )}
               </Text>
             </View>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={
+                crackleStatus.playing
+                  ? "Mettre le son en pause"
+                  : "Écouter le son"
+              }
+              onPress={() => {
+                if (crackleStatus.playing) {
+                  cracklePlayer.pause();
+                } else {
+                  coughPlayer.pause(); // arrête l'autre son
+                  if (
+                    crackleStatus.duration > 0 &&
+                    crackleStatus.currentTime >= crackleStatus.duration - 0.1
+                  ) {
+                    cracklePlayer.seekTo(0);
+                  }
+                  cracklePlayer.play();
+                }
+              }}
+              style={styles.audioCard}
+            >
+              <View style={styles.audioPlayButton}>
+                <Text style={styles.audioPlayIcon}>
+                  {crackleStatus.playing ? "Ⅱ" : "▶"}
+                </Text>
+              </View>
+              <View style={styles.audioDetails}>
+                <Text style={styles.audioTitle}>
+                  AUDIO n°1 : CRÉPITEMENT {"\n"}lors de la respiration d'un
+                  hérisson atteint de vers pulmonaires.
+                </Text>
+                <View style={styles.audioProgressTrack}>
+                  <View
+                    style={[
+                      styles.audioProgressFill,
+                      { width: `${progress}%` },
+                    ]}
+                  />
+                </View>
+              </View>
+            </Pressable>
+
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={
+                coughStatus.playing
+                  ? "Mettre le son en pause"
+                  : "Écouter le son"
+              }
+              onPress={() => {
+                if (coughStatus.playing) {
+                  coughPlayer.pause();
+                } else {
+                  cracklePlayer.pause(); // arrête l'autre son
+                  if (
+                    coughStatus.duration > 0 &&
+                    coughStatus.currentTime >= coughStatus.duration - 0.1
+                  ) {
+                    coughPlayer.seekTo(0);
+                  }
+                  coughPlayer.play();
+                }
+              }}
+              style={styles.audioCard}
+            >
+              <View style={styles.audioPlayButton}>
+                <Text style={styles.audioPlayIcon}>
+                  {coughStatus.playing ? "Ⅱ" : "▶"}
+                </Text>
+              </View>
+              <View style={styles.audioDetails}>
+                <Text style={styles.audioTitle}>
+                  AUDIO n°2 : TOUX {"\n"}d'un hérisson atteint de vers
+                  pulmonaires.
+                </Text>
+                <View style={styles.audioProgressTrack}>
+                  <View
+                    style={[
+                      styles.audioProgressFill,
+                      { width: `${coughProgress}%` },
+                    ]}
+                  />
+                </View>
+              </View>
+            </Pressable>
+
             <View style={{ flexDirection: "row" }}>
               <Text style={styles.bulletTextRed}>{"\n"}▶ </Text>
               <Text style={[styles.bulletText, { flex: 1 }]}>
                 {"\n"}
                 {copy(
-                  "Il est cachectique (très maigre et déshydraté) : creux derrière la nuque et sur les flancs.",
-                  "It is severely underweight and dehydrated: hollow behind the neck and sunken along the sides.",
+                  "Il est cachectique (très maigre et déshydraté) : creux derrière la nuque et sur les flancs (comme les 2 photos ci-dessous).",
+                  "It is severely underweight and dehydrated: hollow behind the neck and sunken along the sides (like the 2 photos below).",
                 )}
               </Text>
             </View>
@@ -382,8 +498,8 @@ export default function Reconnaitre() {
               <Text style={styles.bulletTextRed}>▶ </Text>
               <Text style={[styles.bulletText, { flex: 1 }]}>
                 {copy(
-                  "Des mouches sont autour de lui. Il est infesté d'œufs et/ou d'asticots, une situation extrêmement grave. Les œufs de mouches forment des grappes autour des yeux et/ou des orifices naturels et au niveau du muscle peaucier (aussi appelé jupe de poils).",
-                  "Flies are around it. It is infested with eggs and maggots, a life-threatening condition. Fly eggs appear in clusters around the eyes and/or natural openings, near the skin muscle also known as the skirt of fur.",
+                  "Des mouches sont autour de lui. Il est infesté d'œufs de mouches. Les œufs de mouches forment des grappes autour des yeux et/ou des orifices naturels et au niveau du muscle peaucier (aussi appelé jupe de poils). Il a des asticots, cette situation est extrêmement grave : les asticots s'introduisent dans les tissus blessés et les orifices naturels (oreilles, yeux, nez, bouche et appareil génital) et provoque la mort du hérisson qui se fait dévorer vivant.",
+                  "Fly are around him. It is infested with fly eggs. Fly eggs form clusters around the eyes and/or natural orifices and at the level of the platysma muscle (also called hair skirt). He has maggots, this situation is extremely serious: maggots enter injured tissues and natural orifices (ears, eyes, nose, mouth and genital tract) and cause the death of the hedgehog which is devoured alive.",
                 )}
               </Text>
             </View>
@@ -409,7 +525,7 @@ export default function Reconnaitre() {
               <Text style={[styles.bulletText, { flex: 1 }]}>
                 <Text style={{ fontWeight: "bold", color: COLORS.red }}>
                   {copy(
-                    "Dans toutes ces situations ci-dessus, il faut sans plus attendre mettre en sécurité le hérisson. Cliquez sur le bouton rouge ci-dessous : les premiers gestes puis contacter un centre de soins.",
+                    "Dans toutes ces situations ci-dessus, il faut sans plus attendre mettre en sécurité le hérisson : cliquez sur le bouton rouge ci-dessous les premiers gestes puis contacter un centre de soins.",
                     "In all the situations mentioned above, you must immediately secure the hedgehog (see below) and then contact a wildlife rehabilitation center.",
                   )}
                 </Text>
@@ -455,6 +571,43 @@ const styles = StyleSheet.create({
     paddingTop: Platform.OS === "android" ? 15 : 15,
     justifyContent: "center",
   },
+
+  audioCard: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: "#F44336",
+    borderRadius: 14,
+    padding: 7,
+    marginTop: 14,
+    borderWidth: 1,
+    borderColor: "#F44336",
+  },
+  audioPlayButton: {
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    backgroundColor: COLORS.redDark,
+    alignItems: "center",
+    justifyContent: "center",
+    marginRight: 10,
+  },
+  audioPlayIcon: { color: COLORS.white, fontSize: 18, fontWeight: "bold" },
+  audioDetails: { flex: 1 },
+  audioTitle: {
+    color: "#ffffff",
+    fontSize: 13,
+    fontWeight: "600",
+    marginBottom: 0,
+  },
+  audioProgressTrack: {
+    height: 4,
+    backgroundColor: "rgba(255,255,255,0.4)",
+    borderRadius: 2,
+    overflow: "hidden",
+    marginTop: 5,
+  },
+  audioProgressFill: { height: "100%", backgroundColor: COLORS.greenDark },
+  audioTime: { fontSize: 12, color: "#ffffff" },
 
   imageLegende: {
     fontSize: 15,

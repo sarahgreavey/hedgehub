@@ -2,7 +2,7 @@
 export const CENTERS_DATA = [
   {
     id: 1,
-    dept: "91",
+    dept: "91, Essonne, ile-de-France",
     city: "Orsay",
     name: "CAIO",
     phone: "01 64 55 40 00",
@@ -10,7 +10,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 2,
-    dept: "10",
+    dept: "10, Aube, Grand-Est",
     city: "Soulaines-Dhuys",
     name: "Centre de Sauvegarde Champagne Sud - CPIE du Sud Champagne",
     phone: "06 27 06 56 40 / 03 25 92 56 02",
@@ -18,7 +18,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 3,
-    dept: "12",
+    dept: "12, Aveyron, Occitanie",
     city: "Millau",
     name: "Centre de Sauvegarde de la Faune Sauvage Caussenard (CRSFSC)",
     phone: "05 65 59 09 87 / 06 80 26 11 47",
@@ -26,7 +26,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 4,
-    dept: "14",
+    dept: "14, Calvados, Normandie",
     city: "Valorbiquet",
     name: "Refuge de la Dame Blanche",
     phone: "02 31 63 91 70",
@@ -34,7 +34,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 5,
-    dept: "16",
+    dept: "16, Charente, Nouvelle-Aquitaine",
     city: "Torsac",
     name: "Centre de Faune sauvage CHARENTE NATURE",
     phone: "05 45 24 81 39",
@@ -42,7 +42,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 6,
-    dept: "17",
+    dept: "17, Charente-Maritime, Nouvelle-Aquitaine",
     city: "Rochefort",
     name: "Pole-Nature Marais aux Oiseaux",
     phone: "05 46 75 37 54",
@@ -50,7 +50,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 7,
-    dept: "18",
+    dept: "18, Cher, Centre-Val de Loire",
     city: "Massay",
     name: "Association ATOUPIC",
     phone: "07 45 16 33 12",
@@ -58,7 +58,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 8,
-    dept: "31",
+    dept: "31, Haute-Garonne, Occitanie",
     city: "Toulouse",
     name: "École Vétérinaire de Toulouse",
     phone: "05 61 19 38 00",
@@ -66,7 +66,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 9,
-    dept: "33",
+    dept: "33, Gironde, Nouvelle-Aquitaine",
     city: "Audenge",
     name: "Centre De Soins LPO Aquitaine",
     phone: "06 28 01 39 48 / 05 56 26 20 52",
@@ -74,7 +74,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 10,
-    dept: "34",
+    dept: "34, Herault, Occitanie",
     city: "Villeveyrac",
     name: "LPO VILLEVEYRAC (temporairement fermé)",
     phone: "04 67 78 76 24 / 06 29 81 66 31",
@@ -82,7 +82,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 11,
-    dept: "38",
+    dept: "38, Isère, Auvergne-Rhône-Alpes",
     city: "Le Gua",
     name: "Centre de Sauvegarde de la Faune Sauvage LE TICHODROME",
     phone: "04 57 13 69 47 / 06 25 20 27 69",
@@ -90,7 +90,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 12,
-    dept: "39",
+    dept: "39, Jura, Bourgogne-Franche-Comté",
     city: "L'Étoile",
     name: "Centre de faune sauvage ATHENAS",
     phone: "03 84 24 66 05 / 06 76 78 05 83",
@@ -98,7 +98,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 13,
-    dept: "40",
+    dept: "40, Dordogne, Nouvelle-Aquitaine",
     city: "Pouydesseaux",
     name: "Centre de faune sauvage PALOUME (ALCA TORDA)",
     phone: "05 58 93 92 33 / 06 82 20 00 10",
@@ -106,7 +106,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 14,
-    dept: "44",
+    dept: "44, Loire-Atlantique, Pays de la Loire",
     city: "Nantes",
     name: "CVFSE ONIRIS",
     phone: "02 40 68 77 76 / 02 40 68 78 98",
@@ -114,7 +114,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 15,
-    dept: "45",
+    dept: "45, Loiret, Centre-Val de Loire",
     city: "Combreux",
     name: "APUS APUCES",
     phone: "09 50 29 51 54 / 06 77 81 11 22",
@@ -122,7 +122,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 16,
-    dept: "53",
+    dept: "53, Mayenne, Pays de la Loire",
     city: "Château-Gontier",
     name: "Refuge de l’Arche (fermé)",
     phone: "02 43 07 24 38 / 02 43 70 18 32",
@@ -130,7 +130,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 17,
-    dept: "54",
+    dept: "54, Meurthe-et-Moselle, Grand-Est",
     city: "Valleroy",
     name: "Centre de Sauvegarde de la Faune Lorraine - CFSL",
     phone: "09 70 57 30 30",
@@ -138,7 +138,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 18,
-    dept: "56",
+    dept: "56, Morbihan, Bretagne",
     city: "Languidic",
     name: "Centre de faune sauvage P.I.A.F.S",
     phone: "07 88 87 98 32 / 06 43 22 15 50",
@@ -146,7 +146,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 19,
-    dept: "63",
+    dept: "63, Puy-de-Dôme, Auvergne-Rhône-Alpes",
     city: "Chamalières",
     name: "Centre de faune sauvage PANSE BETES",
     phone: "06 46 62 36 89",
@@ -154,7 +154,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 20,
-    dept: "64",
+    dept: "64, Pyrénées-Atlantiques, Nouvelle-Aquitaine",
     city: "Ustaritz",
     name: "Association Hegalaldia",
     phone: "05 59 43 08 51 / 06 76 83 13 31",
@@ -162,7 +162,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 21,
-    dept: "67",
+    dept: "67, Bas-Rhin, Grand-Est",
     city: "Neuwiller-lès-Saverne",
     name: "GORNA Centre de Faune Sauvage",
     phone: "03 88 01 48 00",
@@ -170,7 +170,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 22,
-    dept: "68",
+    dept: "68, Haut-Rhin, Grand-Est",
     city: "Wittenheim",
     name: "Sauvegarde Faune Sauvage",
     phone: "03 89 57 92 22 / 06 81 82 06 62",
@@ -178,7 +178,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 23,
-    dept: "69",
+    dept: "69, Rhône, Auvergne-Rhône-Alpes",
     city: "Loire-sur-Rhône",
     name: "PIC ASSO HERISSONS RHONE Centre de faune sauvage",
     phone: "06 63 57 73 77",
@@ -186,7 +186,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 24,
-    dept: "74",
+    dept: "74, Haute-Savoie, Auvergne-Rhône-Alpes",
     city: "Groisy",
     name: "ERMUS",
     phone: "04 50 68 42 10 / urgence 07 81 08 42 50",
@@ -194,7 +194,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 25,
-    dept: "76",
+    dept: "76, Seine-Maritime, Île-de-France",
     city: "Allouville-Bellefosse",
     name: "Association CHÊNE centre de sauvegarde faune sauvage",
     phone: "02 35 96 06 54",
@@ -202,7 +202,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 26,
-    dept: "79",
+    dept: "79, Deux-Sèvres, Nouvelle-Aquitaine",
     city: "Échiré",
     name: "L’Arche de Marie Centre de sauvegarde d’Échire",
     phone: "06 67 41 83 58 / 05 49 25 73 68",
@@ -210,7 +210,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 28,
-    dept: "84",
+    dept: "84, Vaucluse, Provence-Alpes-Côte d'Azur",
     city: "Buoux",
     name: "Centre LPO PACA de Buoux",
     phone: "04 65 09 02 20",
@@ -218,7 +218,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 29,
-    dept: "86",
+    dept: "86, Vienne, Nouvelle-Aquitaine",
     city: "Targé",
     name: "CSFSP Centre De Soins Faune Sauvage Poitevine",
     phone: "06 09 85 27 98",
@@ -226,7 +226,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 30,
-    dept: "89",
+    dept: "89, Yonne, Bourgogne-Franche-Comté",
     city: "Fontaine-la-Gaillarde",
     name: "Centre de faune sauvage régional CSOS",
     phone: "03 86 97 86 62 / 06 08 85 01 16",
@@ -234,7 +234,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 31,
-    dept: "91",
+    dept: "91, Essonne, Île-de-France",
     city: "Orsay",
     name: "Les P'tits Kipik",
     phone: "07 81 09 05 10",
@@ -242,7 +242,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 32,
-    dept: "94",
+    dept: "94, Val-de-Marne, Île-de-France",
     city: "Maisons-Alfort",
     name: "Faune Alfort – ENVA École Vétérinaire d’Alfort (attention fermeture les mercredis, samedis et dimanches)",
     phone: "01 43 96 70 20",
@@ -266,7 +266,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 35,
-    dept: "974",
+    dept: "974, La Réunion, Outre-Mer",
     city: "Saint-André",
     name: "SEOR",
     phone: "+262 262 20 46 65",
@@ -274,7 +274,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 36,
-    dept: "08",
+    dept: "08, Ardennes, Grand-Est",
     city: "Olizy-Primat",
     name: "Parc Argonne",
     phone: "03 24 71 07 38",
@@ -282,7 +282,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 37,
-    dept: "17",
+    dept: "17, Charente-Maritime, Nouvelle-Aquitaine",
     city: "Rochefort",
     name: "LPO de Rochefort",
     phone: "05 46 82 12 34",
@@ -290,7 +290,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 38,
-    dept: "62",
+    dept: "62, Pas-de-Calais, Hauts-de-France",
     city: "Calais",
     name: "LPA de Calais",
     phone: "03 21 34 76 02",
@@ -314,7 +314,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 41,
-    dept: "68",
+    dept: "68, Haut-Rhin, Grand-Est",
     city: "Hunawihr",
     name: "Sentinelle Nature Alsace",
     phone: "06 60 10 30 86",
@@ -331,7 +331,7 @@ export const CENTERS_DATA = [
 
   {
     id: 44,
-    dept: "73",
+    dept: "73, Haute-Savoie, Auvergne-Rhône-Alpes",
     city: "Montagnole",
     name: "Le Tétras Libre",
     phone: "07 83 80 05 46",
@@ -347,7 +347,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 46,
-    dept: "67",
+    dept: "67, Bas-Rhin, Grand-Est",
     city: "Rosenwiller",
     name: "LPO Alsace",
     phone: "03 88 04 42 12 / 03 88 22 07 35",
@@ -363,7 +363,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 48,
-    dept: "69",
+    dept: "69, Rhône, Auvergne-Rhône-Alpes",
     city: "Saint-Forgeux",
     name: "l'Hirondelle",
     phone: "04 74 05 78 85",
@@ -371,7 +371,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 49,
-    dept: "BELGIQUE",
+    dept: "BELGIQUE BE",
     city: "Birds Bay",
     name: "CREAVES Birds Bay",
     phone: "0495 31 14 21",
@@ -395,7 +395,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 52,
-    dept: "Suisse",
+    dept: "Suisse CH",
     city: "Agarn",
     name: "IGEL Station",
     phone: "+41 79 664 17 57",
@@ -403,7 +403,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 53,
-    dept: "SUISSE",
+    dept: "SUISSE CH",
     city: "Chablais",
     name: "SOS Hérissons Chablais",
     phone: "+41 79 765 92 62",
@@ -563,7 +563,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 73,
-    dept: "18",
+    dept: "18, Cher, Centre-Val de Loire",
     city: "La Guerche-sur-l'Aubois",
     name: "Hôpital Faune Sauvage Centre France",
     phone: "06 64 41 67 34",
@@ -571,7 +571,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 74,
-    dept: "94",
+    dept: "94, Val-de-Marne, Île-de-France",
     city: "Saint-Maur-des-Fossés",
     name: "Les P'tits Kipik de St Maur",
     phone: "06 99 74 86 30",
@@ -587,7 +587,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 76,
-    dept: "06",
+    dept: "06, Alpes-Maritimes, Provence-Alpes-Côte d'Azur",
     city: "Saint-Cézaire-sur-Siagne",
     name: "Instinct AniMal SOS Faune Sauvage",
     phone: "09 82 73 15 17",
@@ -595,7 +595,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 77,
-    dept: "47",
+    dept: "47, Dordogne, Nouvelle-Aquitaine",
     city: "Tonneins",
     name: "Centre de Soins de la Faune Sauvage de Tonneins",
     phone: "06 18 53 72 55",
@@ -603,7 +603,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 78,
-    dept: "91",
+    dept: "91, Essonne, Île-de-France",
     city: "Dourdan",
     name: "Antenne Faune Essonne",
     phone: "06 40 94 12 02",
@@ -611,7 +611,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 43,
-    dept: "91",
+    dept: "91, Essonne, Île-de-France",
     city: "Vert-le-Grand",
     name: "Faune Essonne",
     phone: "À compléter",
@@ -619,7 +619,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 79,
-    dept: "36",
+    dept: "36, Indre, Centre-Val de Loire",
     city: "Argenton-sur-Creuse",
     name: "Faune 36 (actuellement fermé)",
     phone: "07 88 85 11 18",
@@ -627,7 +627,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 80,
-    dept: "91",
+    dept: "91, Essonne, Île-de-France",
     city: "Ballancourt-sur-Essonne",
     name: "Mille Piquants",
     phone: "01 69 64 72 13",
@@ -635,7 +635,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 81,
-    dept: "80",
+    dept: "80, Somme, Hauts-de-France",
     city: "Fouencamps",
     name: "Le Sanctuaire des hérissons",
     phone: "03 22 09 21 03",
@@ -643,7 +643,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 82,
-    dept: "60",
+    dept: "60, Oise, Hauts-de-France",
     city: "Boissy-Fresnoy",
     name: "Picardie Faune Sauvage, centre de soins",
     phone: "06 11 28 76 06",
@@ -651,7 +651,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 83,
-    dept: "88",
+    dept: "88, Vosges, Grand-Est",
     city: "Bussang",
     name: "Chez Risson le Hérisson",
     phone: "06 95 42 44 09",
@@ -659,7 +659,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 84,
-    dept: "95",
+    dept: "95, Val-d'Oise, Île-de-France",
     city: "Taverny",
     name: "Piqu'enBoule",
     phone: "À compléter",
@@ -667,7 +667,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 85,
-    dept: "34",
+    dept: "34, Hérault, Occitanie",
     city: "Laroque",
     name: "Centre de faune sauvage GOUPIL CONNEXION",
     phone: "04 67 42 63 16 / 06 52 49 70 01",
@@ -675,7 +675,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 86,
-    dept: "05",
+    dept: "05, Hautes-Alpes, Provence-Alpes-Côte d'Azur",
     city: "Plan-de-Vitrolles",
     name: "Aquila 05- Centre de Soins Petits Mammifères",
     phone: "04 92 54 74 31 / 06 77 97 21 22",
@@ -683,7 +683,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 87,
-    dept: "92",
+    dept: "92, Hauts-de-Seine, Île-de-France",
     city: "Rueil-Malmaison",
     name: "Urgence Hérissons IDF Ouest",
     phone: "06 14 31 75 99",
@@ -691,7 +691,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 88,
-    dept: "DE",
+    dept: "DE, Allemagne",
     city: "Allemagne",
     name: "Menschen für Tiere, Igelstation",
     phone: "À compléter",
@@ -699,7 +699,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 89,
-    dept: "76",
+    dept: "76, Seine-Maritime, Normandie",
     city: "Les Loges",
     name: "Piques et Plumes",
     phone: "06 85 27 79 36",
@@ -707,7 +707,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 90,
-    dept: "60",
+    dept: "60, Oise, Hauts-de-France",
     city: "Bailleul-sur-Thérain",
     name: "Centre de soins E.N.V.O.L.",
     phone: "03 44 46 90 01 / 06 82 48 07 11",
@@ -715,7 +715,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 91,
-    dept: "22",
+    dept: "22, Côtes-d'Armor, Bretagne",
     city: "Pleumeur-Bodou",
     name: "Station Ornithologique de l’Ile Grande",
     phone: "02 96 91 91 40",
@@ -723,7 +723,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 92,
-    dept: "78",
+    dept: "78, yvelines, Île-de-France",
     city: "Chevreuse",
     name: "Piqu'Epique (Vallée de Chevreuse)",
     phone: "07 43 27 56 03",
@@ -731,7 +731,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 93,
-    dept: "49",
+    dept: "49, Maine-et-Loire, Pays de la Loire",
     city: "Cléré-sur-Layon",
     name: "NOCTIS Hérissons",
     phone: "07 84 16 34 50",
@@ -739,7 +739,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 94,
-    dept: "41",
+    dept: "41, Loiret, Centre-Val de Loire",
     city: "Saint-Aignan-sur-Cher",
     name: "Centre de soins Beauval Nature",
     phone: "0 800 080 000",
@@ -755,7 +755,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 96,
-    dept: "56",
+    dept: "56, Morbihan, Bretagne",
     city: "Kernascléden",
     name: "Sea Shepherd Center",
     phone: "07 65 17 22 88",
@@ -763,7 +763,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 97,
-    dept: "56",
+    dept: "56, Morbihan",
     city: "Pont-Scorff",
     name: "SOS FAUNE SAUVAGE BRETAGNE",
     phone: "02 57 63 13 13",
@@ -771,7 +771,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 98,
-    dept: "49",
+    dept: "49, Maine-et-Loire, Pays de la Loire",
     city: "Chemillé-en-Anjou",
     name: "SOS Hérissons 49 Antenne d'Angers",
     phone: "06 82 48 62 34",
@@ -779,7 +779,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 99,
-    dept: "53",
+    dept: "53, Mayenne",
     city: "Mayenne",
     name: "Les Moelleux de Romenaie",
     phone: "06 33 50 11 40",
@@ -787,7 +787,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 100,
-    dept: "81",
+    dept: "81, Tarn, Occitanie",
     city: "Terre-de-Bancalié",
     name: "Endemic'Amis",
     phone: "06 68 20 88 95",
@@ -803,7 +803,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 102,
-    dept: "46",
+    dept: "46, Lot, Occitanie",
     city: "Lebreil",
     name: "Centre de soins La Belette",
     phone: "07 88 64 15 41",
@@ -819,7 +819,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 104,
-    dept: "87",
+    dept: "87, Haute-Vienne, Nouvelle-Aquitaine",
     city: "Razès",
     name: "Association Erina",
     phone: "07 44 95 08 99",
@@ -827,7 +827,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 105,
-    dept: "44",
+    dept: "44, Loire-Atlantique, Pays de la Loire",
     city: "Saint-Mars-de-Coutais",
     name: "FAUNALIS",
     phone: "06 88 82 28 29",
@@ -835,7 +835,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 106,
-    dept: "08",
+    dept: "08, Ardennes, Hauts-de-France",
     city: "Lucquy",
     name: "CAIO Champagne Ardennes",
     phone: "03 24 72 09 92 / 06 13 29 03 27",
@@ -843,7 +843,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 107,
-    dept: "26",
+    dept: "26, Drôme, Auvergne-Rhône-Alpes",
     city: "Crest",
     name: "Antenne de l'Hirondelle 26",
     phone: "09 52 56 00 80",
@@ -851,7 +851,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 108,
-    dept: "29",
+    dept: "29, Finistère, Bretagne",
     city: "Le Tréhou",
     name: "Le Hameau des Hérissons",
     phone: "07 62 48 84 71",
@@ -859,7 +859,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 109,
-    dept: "35",
+    dept: "35, Ille-et-Vilaine, Bretagne",
     city: "Saint-Sulpice-la-Forêt",
     name: "HERINOE",
     phone: "02 57 63 13 13",
@@ -867,7 +867,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 110,
-    dept: "37",
+    dept: "37, Indre-et-Loire, Centre-Val de Loire",
     city: "Tours",
     name: "Réseau VETLOIRE",
     phone: "0 800 08 00 00",
@@ -875,7 +875,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 111,
-    dept: "59",
+    dept: "59, Nord, Hauts-de-France",
     city: "Lille",
     name: "SAFE Lille",
     phone: "À compléter",
@@ -883,7 +883,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 112,
-    dept: "72",
+    dept: "72, Sarthe, Pays de la Loire",
     city: "Saint-Denis-d'Orques",
     name: "Erinaceus France",
     phone: "06 60 32 32 23 / 07 49 66 61 77",
@@ -891,7 +891,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 113,
-    dept: "75",
+    dept: "75, Paris, Île-de-France",
     city: "Paris",
     name: "Erinaceus France",
     phone: "06 60 32 32 23 / 07 49 36 68 88",
@@ -899,7 +899,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 114,
-    dept: "83",
+    dept: "83, Var, Provence-Alpes-Côte d'Azur",
     city: "Cuers",
     name: "TOTEM PACA",
     phone: "04 83 65 02 79",
@@ -907,7 +907,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 115,
-    dept: "87",
+    dept: "87, Haute-Vienne, Nouvelle-Aquitaine",
     city: "Verneuil-sur-Vienne",
     name: "SOS Faune Sauvage Limousin",
     phone: "07 78 07 11 23",
@@ -915,7 +915,7 @@ export const CENTERS_DATA = [
   },
   {
     id: 116,
-    dept: "89",
+    dept: "89, Yonne, Bourgogne-Franche-Comté",
     city: "Fontaine-la-Gaillarde",
     name: "Museum d'Histoire Naturelle",
     phone: "03 86 72 96 40",

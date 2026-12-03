@@ -126,7 +126,10 @@ export default function PremiersGestes() {
                   <>
                     Munissez-vous d&apos;une{" "}
                     <Text style={styles.bold}>paire de gants épais</Text> ou
-                    d&apos;une <Text style={styles.bold}>serviette éponge</Text>{" "}
+                    d&apos;une{" "}
+                    <Text style={styles.bold}>
+                      serviette éponge repliée plusieurs fois
+                    </Text>{" "}
                     pour prendre le hérisson.
                   </>
                 ) : (
@@ -158,10 +161,37 @@ export default function PremiersGestes() {
                       vieux tissus propres et non effilochés
                     </Text>{" "}
                     : torchons, serviettes éponges, serviettes de table, draps
-                    ou langes. Caché, le hérisson sera moins stressé.
+                    ou langes. Lorsque, le hérisson est couvert et caché, il est
+                    moins stressé.
                   </>
                 ) : (
-                  "Cover the hedgehog with old, non-fraying fabrics such as tea towels, bath towels, table napkins, sheets or cloths. A covered hedgehog will be less stressed."
+                  "Cover the hedgehog with old, non-fraying fabrics such as tea towels, bath towels, table napkins, sheets or cloths. When a hedgehog is covered and hidden, it is less stressed."
+                )}
+              </Text>
+            </View>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"▶ "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {language === "fr" ? (
+                  <>
+                    Ne <Text style={styles.bold}>pas donner à boire</Text>,{" "}
+                    <Text style={styles.bold}>ni à manger.</Text>{" "}
+                  </>
+                ) : (
+                  "Do not give anything to drink or eat."
+                )}
+              </Text>
+            </View>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"▶ "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {language === "fr" ? (
+                  <>
+                    Ne <Text style={styles.bold}>pas mettre de foin</Text>,{" "}
+                    <Text style={styles.bold}>ni de paille.</Text>{" "}
+                  </>
+                ) : (
+                  "do not use hay or straw."
                 )}
               </Text>
             </View>
@@ -185,12 +215,15 @@ export default function PremiersGestes() {
               {language === "fr" ? (
                 <>
                   Déposez au fond du carton une{" "}
-                  <Text style={styles.bold}>bouteille d&apos;eau chaude</Text>{" "}
+                  <Text style={styles.bold}>
+                    bouteille d&apos;eau chaude, (non bouillante, au alentour de
+                    36°C)
+                  </Text>{" "}
                   ou une <Text style={styles.bold}>bouillotte. </Text>Elles
                   doivent être{" "}
                   <Text style={styles.bold}>entourée d&apos;un linge</Text> pour
                   éviter les brûlures. Ou si vous avez un{" "}
-                  <Text style={styles.bold}>tapis chauffant</Text> mettez-le{" "}
+                  <Text style={styles.bold}>tapis chauffant,</Text> placez-le{" "}
                   <Text style={styles.bold}>en dessous du carton.</Text>
                 </>
               ) : (
@@ -232,8 +265,8 @@ export default function PremiersGestes() {
               <Text style={[styles.instructionText, { flex: 1 }]}>
                 {language === "fr" ? (
                   <>
-                    Si vous n&apos;avez pas de petite{" "}
-                    <Text style={styles.bold}>balance</Text>,{" "}
+                    Si vous n&apos;avez pas de{" "}
+                    <Text style={styles.bold}>balance de cuisine</Text>,{" "}
                     <Text style={styles.bold}>estimez à l&apos;œil</Text> la{" "}
                     <Text style={styles.bold}>taille du hérisson</Text> :
                     mandarine, gros citron, orange ou pamplemousse.
@@ -251,10 +284,10 @@ export default function PremiersGestes() {
                 {language === "fr" ? (
                   <>
                     Si vous avez une petite{" "}
-                    <Text style={styles.bold}>balance</Text>,{" "}
+                    <Text style={styles.bold}>balance de cuisine,</Text>{" "}
                     <Text style={styles.bold}>pesez le hérisson</Text>,{" "}
                     <Text style={styles.bold}>notez son poids</Text> et
-                    remettez-le dans le carton.
+                    remettez-le au fond du carton.
                   </>
                 ) : (
                   "Weigh the hedgehog, write down its weight, then put it back in the box."
@@ -267,21 +300,7 @@ export default function PremiersGestes() {
               styles.instructionContainer,
               { marginBottom: 10, marginTop: -5 },
             ]}
-          >
-            <View style={{ flexDirection: "row" }}>
-              <Text style={styles.instructionTextBullet}>{"▶ "}</Text>
-              <Text style={[styles.instructionText, { flex: 1 }]}>
-                {language === "fr" ? (
-                  <>
-                    Ne <Text style={styles.bold}>pas donner à boire</Text>,{" "}
-                    <Text style={styles.bold}>ni à manger.</Text>{" "}
-                  </>
-                ) : (
-                  "Do not give anything to drink or eat."
-                )}
-              </Text>
-            </View>
-          </View>
+          ></View>
 
           <View style={styles.illustrationContainer}>
             <View style={styles.illustrationRow}>

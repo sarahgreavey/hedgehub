@@ -41,19 +41,21 @@ export default function PremiersGestes() {
       title: "5. LE SAVIEZ-VOUS ?",
       section1: "Statut juridique du Hérisson",
       section2: "Classement du hérisson",
-      section3: "Le régime du hérisson",
-      section4: "Les puces du hérisson",
-      section5: "L'hibernation du hérisson",
-      section6: "Le tenrec-hérisson",
+      section3: "Longévité du hérisson",
+      section4: "Le régime du hérisson",
+      section5: "Les puces du hérisson",
+      section6: "L'hibernation du hérisson",
+      section7: "Le tenrec-hérisson",
     },
     en: {
       title: "5. DID YOU KNOW?",
       section1: "Legal status of the hedgehog",
       section2: "Classification of the hedgehog",
-      section3: "The hedgehog diet",
-      section4: "Hedgehog fleas",
-      section5: "Hibernation of the hedgehog",
-      section6: "The tenrec-hedgehog",
+      section3: "Lifespan of the hedgehog",
+      section4: "The hedgehog diet",
+      section5: "Hedgehog fleas",
+      section6: "Hibernation of the hedgehog",
+      section7: "The tenrec-hedgehog",
     },
   }[language];
   const copy = (fr: string, en: string) => (language === "fr" ? fr : en);
@@ -287,9 +289,56 @@ export default function PremiersGestes() {
             <Text style={styles.instructionTextBullet}> {"▶"} </Text>
             <Text style={[styles.instructionText, { flex: 1 }]}>
               {copy(
-                "On pense à tord que le hérisson se nourrit essentiellement de limaces, d'escargots et de vers de terre. Alors que son régime devrait principalement être composé... d'insectes et de ses larves. C'est donc un insectivore ! \nIl peut également se nourrir de petits mammifères morts et de fruits tombés \nau sol.",
-                "It is wrongly believed that the hedgehog feeds mainly on slugs, snails and earthworms. While its diet is mainly composed of insects and is therefore an insectivore! it can also feed on small mammals and fallen fruits.",
+                "Le hérisson d'Europe peut vivre jusqu'à 10 ans, mais la plupart des hérissons dans la nature ",
+                "the hedgehog can live up to 10 years, but most hedgehogs in the wild ",
               )}
+              <Text style={styles.bold}>
+                {copy(
+                  "meurent prématurément avant l'âge de 2 ans.",
+                  "die before the age of 2 years.",
+                )}
+              </Text>
+            </Text>
+          </View>
+          <View style={(styles.instructionContainer, { marginTop: 4 })}>
+            <View style={{ flexDirection: "row" }}>
+              <Text style={styles.instructionTextBullet}>{"▶ "}</Text>
+              <Text style={[styles.instructionText, { flex: 1 }]}>
+                {copy(
+                  "En 2026, sur les hérissons nés de l'année, il y en a 75% qui ne passent pas leur premier hiver. L'espèce a à peine le temps de se reproduire pour perpétuer.",
+                  "In 2026, of the hedgehogs born that year, 75% will not survive their first winter. The species barely has time to reproduce to perpetuate itself.",
+                )}
+              </Text>
+            </View>
+          </View>
+        </View>
+
+        {/* SECTION 4 */}
+        <View style={styles.section}>
+          <Text style={styles.sectionNumber}>{t.section4} </Text>
+          <View style={[styles.illustrationContainer, { gap: 4 }]}></View>
+          <View style={{ flexDirection: "row" }}>
+            <Text style={styles.instructionTextBullet}> {"▶"} </Text>
+            <Text style={[styles.instructionText, { flex: 1 }]}>
+              {copy(
+                "On pense à tort que le hérisson se nourrit essentiellement de limaces, d'escargots et de vers de terre. Alors que son régime devrait principalement être composé ",
+                "It is wrongly believed that the hedgehog feeds mainly on slugs, snails and earthworms. In fact, its diet should mainly consist of ",
+              )}
+              <Text style={styles.bold}>
+                {copy(
+                  "d'insectes et de leurs larves.",
+                  "insects and their larvae.",
+                )}
+              </Text>
+              {copy(" C'est donc un ", " It is therefore an ")}
+              <Text style={styles.bold}>insectivore !</Text>
+              {copy(" \nIl peut également se nourrir de ")}
+              <Text style={styles.bold}>
+                {copy(
+                  "petits mammifères morts et de fruits tombés au sol.",
+                  "It can also feed on dead small mammals and fallen fruit.",
+                )}
+              </Text>
             </Text>
           </View>
           <View style={(styles.instructionContainer, { marginTop: 4 })}>
@@ -305,9 +354,9 @@ export default function PremiersGestes() {
           </View>
         </View>
 
-        {/* SECTION 4 */}
+        {/* SECTION 5 */}
         <View style={styles.section}>
-          <Text style={styles.sectionNumber}>{t.section4} </Text>
+          <Text style={styles.sectionNumber}>{t.section5} </Text>
           <View style={[styles.illustrationContainer, { gap: 4 }]}></View>
           <View style={[styles.instructionContainer, { marginTop: 4 }]}>
             <View style={{ flexDirection: "row" }}>
@@ -329,8 +378,8 @@ export default function PremiersGestes() {
           </View>
         </View>
 
-        {/* SECTION 5 */}
-        <Text style={styles.sectionNumber}>{t.section5} </Text>
+        {/* SECTION 6 */}
+        <Text style={styles.sectionNumber}>{t.section6} </Text>
 
         <Text style={[styles.instructionText, { flex: 1 }]}>
           {copy(
@@ -370,10 +419,10 @@ export default function PremiersGestes() {
           </View>
         </View>
 
-        {/* SECTION 6 */}
+        {/* SECTION 7 */}
         <View style={styles.section}>
-          <Text style={styles.sectionNumber}>{t.section6} </Text>
-          <View style={[styles.illustrationContainer]}>
+          <Text style={styles.sectionNumber}>{t.section7} </Text>
+          <View style={[styles.illustrationContainer, { gap: 4 }]}>
             <View style={styles.illustrationRow}>
               <Image
                 source={require("../../assets/images/images_tenrec.jpg")} // Remplacez gloves.png par le vrai nom de votre fichier

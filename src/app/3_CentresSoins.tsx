@@ -41,7 +41,7 @@ export default function CentresSoins() {
       intro: "Vous avez consulté les 2 premières étapes :",
       prepare: "Préparez les informations à communiquer au centre de soins :",
       searchLabel:
-        "Tapez le numéro de votre département ou celui le plus proche de chez vous.\nOu tapez le nom du centre (si vous le connaissez).",
+        "Tapez les 2 premiers numéros \nou le nom de votre département \nou celui le plus proche de chez vous. \nOu tapez le nom de votre région.\nOu tapez le nom du centre (si vous le connaissez).",
       follow: "Suivez les conseils du centre de soins. Merci beaucoup !",
       update: "Dernière mise à jour : Juin 2026",
       noResult: "Aucun centre trouvé pour cette recherche.",
@@ -65,7 +65,7 @@ export default function CentresSoins() {
       intro: "You have consulted the first 2 steps:",
       prepare: "Prepare the information to share with the care center:",
       searchLabel:
-        "Type your department number or the one closest to you.\nOr type the center name (if you know it).",
+        "Type the first two digits of your department number or the one closest to you. Or type the name of your region.\nOr type the center name (if you know it).",
       follow: "Follow the care center's advice. Thank you very much!",
       update: "Last update: June 2026",
       noResult: "No center found for this search.",
@@ -259,7 +259,7 @@ export default function CentresSoins() {
             {language === "fr" ? "le plus proche" : "closest to you"}
           </Text>{" "}
           {language === "fr"
-            ? "dans la liste ci-dessous."
+            ? "dans la liste plus bas."
             : "from the list below."}
           {"\n"} {"\n"}
           {language === "fr"
@@ -316,9 +316,10 @@ export default function CentresSoins() {
             filteredCenters.map((center) => (
               <View key={center.id} style={styles.centerCard}>
                 {center.dept !== "À compléter" && (
-                  <Text style={styles.centerDept}>
-                    {center.dept} - {center.city}
-                  </Text>
+                  <>
+                    <Text style={styles.centerDept}>{center.dept}</Text>
+                    <Text style={styles.centerCity}>{center.city}</Text>
+                  </>
                 )}
                 <Text style={styles.centerName}>{center.name}</Text>
                 {center.phone !== "À compléter" && (
@@ -555,7 +556,8 @@ const styles = StyleSheet.create({
   centerName: {
     fontSize: 15,
     fontWeight: "600",
-    marginVertical: 5,
+    marginTop: 5,
+    marginBottom: 5,
   },
   centerContact: {
     fontSize: 16,
@@ -572,5 +574,11 @@ const styles = StyleSheet.create({
     fontSize: 16,
     color: COLORS.blue, // Couleur bleue pour indiquer un lien
     textDecorationLine: "underline", // Soulignage
+  },
+  centerCity: {
+    fontSize: 17,
+    fontWeight: "normal",
+    color: COLORS.orangeDark,
+    marginTop: 4,
   },
 });
